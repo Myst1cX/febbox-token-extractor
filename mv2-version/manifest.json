@@ -1,12 +1,14 @@
 {
   "manifest_version": 2,
   "name": "Febbox Token Extractor",
-  "version": "1.1",
+  "version": "1.2",
   "description": "Extracts your Febbox session token from the ui cookie and displays it for easy copying. No data is sent anywhere.",
   "permissions": [
     "cookies",
     "https://febbox.com/*",
-    "https://www.febbox.com/*"
+    "https://www.febbox.com/*",
+    "https://febcloud.com/*",
+    "https://www.febcloud.com/*"
   ],
   "icons": {
     "16": "icons/icon16.png",
