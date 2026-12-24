@@ -1,6 +1,7 @@
 # Febbox Token Extractor
 
-A browser extension that displays your Febbox session token (the `ui` cookie) so you can copy it. It supports febcloud.com and febbox.com, and sends no data anywhere.
+A browser extension that displays your Febbox session token (the `ui` cookie) so you can copy it.   
+It supports febcloud.com and febbox.com, and sends no data anywhere.    
 
 ## Installation
 
