@@ -50,8 +50,8 @@ Download the file for your browser from the [latest release](https://github.com/
 
 If your token no longer works:
 
-1. Open the extension and click **Delete Cookie**.
-2. Log in to febcloud.com again.
+1. Open the extension on febcloud.com and click **Delete Cookie**.
+2. Refresh the page and log in to Febbox again. 
 3. Click **Get Token** and check that the issue date is current.
 
 Your token grants access to your account. Do not share it.
