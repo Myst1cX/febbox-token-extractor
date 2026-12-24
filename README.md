@@ -1,44 +1,56 @@
 # Febbox Token Extractor
 
-A browser extension that shows the Febbox token (the `ui` cookie) so it can be copied. Works with febcloud.com and febbox.com. No data is sent anywhere.
+A browser extension that displays your Febbox session token (the `ui` cookie) so you can copy it. It supports febcloud.com and febbox.com, and sends no data anywhere.
 
-## Install
+## Installation
 
-Download the ZIP from the latest [release](https://github.com/Myst1cX/febbox-token-extractor/releases) and unzip it.
+Download the file for your browser from the [latest release](https://github.com/Myst1cX/febbox-token-extractor/releases/latest).
 
-**Chrome, Edge and other Chromium browsers (MV3 ZIP)**
+| Browser | File | Installation |
+| --- | --- | --- |
+| Firefox 142 or newer | `mv2` signed `.xpi` | Permanent |
+| Firefox 142 or newer | `mv2` `.zip` | Removed when Firefox restarts |
+| Chrome, Edge and other Chromium browsers | `mv3` `.zip` | Permanent |
 
-1. Open `chrome://extensions`.
-2. Turn on **Developer mode**.
+### Firefox (signed XPI, recommended)
+
+1. Open `about:addons`.
+2. Click the gear icon and select **Install Add-on From File**.
+3. Choose the downloaded `.xpi` file and click **Add**.
+
+### Firefox (temporary)
+
+1. Unzip the downloaded file.
+2. Open `about:debugging#/runtime/this-firefox`.
+3. Click **Load Temporary Add-on** and select `manifest.json`.
+
+### Chromium browsers
+
+1. Unzip the downloaded file.
+2. Open `chrome://extensions` and enable **Developer mode**.
 3. Click **Load unpacked** and select the unzipped folder.
 
-**Firefox 142 or newer (MV2 ZIP)**
+## Usage
 
-1. Open `about:debugging#/runtime/this-firefox`.
-2. Click **Load Temporary Add-on**.
-3. Select `manifest.json` in the unzipped folder.
-
-Firefox removes temporary add-ons when it restarts.
-
-## Get a token
-
-1. Go to [febcloud.com](https://www.febcloud.com/) and log in with Google.
+1. Log in at [febcloud.com](https://www.febcloud.com/) with Google.
 2. Open the extension and click **Get Token**.
 3. Click **Copy**.
-4. Close the tab, but do **not** log out.
+4. Close the tab without logging out.
 
 ## Manual method
 
-1. Go to [febcloud.com](https://www.febcloud.com/) and log in with Google.
+1. Log in at [febcloud.com](https://www.febcloud.com/) with Google.
 2. Open DevTools (F12).
-3. Go to **Application** → **Cookies** (**Storage** in Firefox).
+3. Go to **Application** (**Storage** in Firefox), then **Cookies**.
 4. Copy the value of the `ui` cookie.
-5. Close the tab, but do **not** log out.
+5. Close the tab without logging out.
 
-## Old or invalid token
+## Troubleshooting
+
+If your token no longer works:
 
 1. Open the extension and click **Delete Cookie**.
 2. Log in to febcloud.com again.
-3. Click **Get Token** and check the issue date.
+3. Click **Get Token** and check that the issue date is current.
 
-The token gives access to the account, so do not share it.
+Your token grants access to your account. Do not share it.
